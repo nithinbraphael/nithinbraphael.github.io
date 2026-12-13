@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f4eddb;
+    color: #26231f;
+    font-family: Georgia, serif;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.masthead {
+    text-align: center;
+}
+
+.topline {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-family: monospace;
+    font-size: 11px;
+    border-bottom: 1px solid #26231f;
+    padding-bottom: 10px;
+}
+
+.newspaper-name {
+    font-size: clamp(38px, 8vw, 85px);
+    font-weight: bold;
+    letter-spacing: -4px;
+    margin: 15px 0 0;
+}
+
+.tagline {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin: 10px 0 20px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 2px solid #26231f;
+    border-bottom: 2px solid #26231f;
+    padding: 14px 0;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: inherit;
+    font-family: monospace;
+    font-size: 11px;
+}
+
+.navigation a:hover {
+    color: #922e28;
+}
+
+.lead-story {
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 1px solid #26231f;
+}
+
+.category {
+    color: #922e28;
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.lead-story h1 {
+    font-size: clamp(42px, 8vw, 85px);
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 21px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.intro {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.section-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.story {
+    padding: 30px 20px;
+    border-bottom: 1px solid #aaa18f;
+    border-right: 1px solid #aaa18f;
+}
+
+.story:nth-child(3n) {
+    border-right: none;
+}
+
+.story h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.story p:not(.category) {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.story a {
+    color: #922e28;
+    font-family: monospace;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 10px;
+    margin-top: 30px;
+    border-top: 3px double #26231f;
+}
+
+footer h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-family: monospace;
+    font-size: 10px;
+    line-height: 2;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .newspaper-name {
+        letter-spacing: -2px;
+    }
+
+    .section-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .story:nth-child(3n) {
+        border-right: 1px solid #aaa18f;
+    }
+
+    .story:nth-child(2n) {
+        border-right: none;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 420px) {
+    .section-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story {
+        border-right: none !important;
+    }
+}
